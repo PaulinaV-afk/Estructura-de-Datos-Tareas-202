@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "JuegoSerpiente",
+            "request": "launch",
+            "mainClass": "Proyectos.JuegoSerpiente",
+            "projectName": "Estructura de datos_2121606c"
+        },
+        {
+            "type": "java",
             "name": "PilaArreglo",
             "request": "launch",
             "mainClass": "PilaArreglo",
